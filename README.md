@@ -1,0 +1,1 @@
+An end-to-end Machine Learning project that predicts customer spending based on demographic information, income, purchasing behaviour and marketing campaign responses using Python, Scikit-learn and Streamlit.
